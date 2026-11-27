@@ -6,7 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/firstlevel.unity
+    path: Assets/Scenes/normal level.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/harder level.unity
+    guid: c90d42400124e27418e5a87d0f4d826f
+  - enabled: 1
+    path: Assets/Scenes/main menu.unity
+    guid: 2346b3ac2a686b647870f41ad994ab91
+  - enabled: 1
+    path: Assets/Scenes/time trial.unity
+    guid: d9e23dea16d045a45b7b68e0c4e9d2ab
+  - enabled: 1
+    path: Assets/Scenes/collect.unity
+    guid: 5a281228556886f4a81f48b05926240e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
